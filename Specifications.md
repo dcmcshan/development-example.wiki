@@ -7,4 +7,4 @@ How do we want to refer to requirements?
 **shall** add two numbers
 validate by test
 
-[I'm a relative reference to a repository file](../development-example/master/python-module.py)
+[I'm a relative reference to a repository file](../master/python-module.py)
