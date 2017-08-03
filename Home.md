@@ -1,3 +1,5 @@
 Welcome to the development-example wiki!
 
-[[Specifications]]
+[Requirements](https://github.com/dcmcshan/development-example/labels/requirement)
+
+[Documentation](https://dcmcshan.github.io/development-example/)
